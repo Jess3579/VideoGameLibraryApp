@@ -1,0 +1,19 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="game-hero">
+    <div class="game-card">
+        <h1>Game Vault</h1>
+        <p>
+            Keep track of your favorite games, genres, platforms, release years, and ratings.
+        </p>
+
+        <div class="button-row">
+            <a class="btn btn-primary" asp-page="/Games/Index">View Games</a>
+            <a class="btn btn-secondary" asp-page="/Genres/Index">View Genres</a>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,159 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+body {
+    background-image: url('https://images.unsplash.com/photo-1605902711622-cfb43c44367f');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Change heading colors */
+h1, h2, h3 {
+    color: #2c3e50;
+}
+
+/* Navbar background color */
+.navbar {
+    background-color: #dfe6e9 !important;
+}
+
+/* Button color change */
+.btn-primary {
+    background-color: #6c5ce7;
+    border-color: #6c5ce7;
+}
+.home-container {
+    text-align: center;
+    margin-top: 100px;
+}
+
+    .home-container h1 {
+        font-size: 3rem;
+        margin-bottom: 10px;
+        color: #1d3557;
+    }
+
+    .home-container p {
+        margin-bottom: 30px;
+    }
+
+    .home-container img {
+        width: 70%;
+        max-width: 700px;
+        border-radius: 15px;
+    }
+.home-container {
+    text-align: center;
+    margin-top: 120px;
+}
+
+    .home-container h1 {
+        font-size: 3rem;
+        margin-bottom: 10px;
+        color: #1d3557;
+    }
+
+    .home-container p {
+        margin-bottom: 25px;
+        font-size: 1.1rem;
+    }
+
+/* Add glow/modern feel */
+.home-container {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 50px;
+    border-radius: 15px;
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+.btn-primary {
+    background: linear-gradient(135deg, #6366f1, #4f46e5);
+    border: none;
+}
+
+.btn-secondary {
+    background-color: #64748b;
+    border: none;
+}
+body {
+    background: linear-gradient(135deg, #eef2ff, #c7d2fe);
+}
+
+main {
+    min-height: 720px;
+}
+
+.game-hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.game-card {
+    background: white;
+    padding: 55px;
+    border-radius: 20px;
+    text-align: center;
+    max-width: 700px;
+    margin: auto;
+    box-shadow: 0 15px 40px rgba(99, 102, 241, 0.2);
+    border: 1px solid rgba(99, 102, 241, 0.2);
+}
+
+    .game-card h1 {
+        font-size: 3.2rem;
+        font-weight: 700;
+        color: #4f46e5;
+    }
+
+    .game-card p {
+        font-size: 1.2rem;
+        color: #333;
+        margin-bottom: 30px;
+    }
+
+.button-row .btn {
+    padding: 12px 22px;
+    margin: 5px;
+    border-radius: 10px;
+}
+
+.navbar {
+    background-color: #e8edf2 !important;
+}
+
+.footer {
+    background-color: rgba(255, 255, 255, 0.9);
+}
